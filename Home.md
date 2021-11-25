@@ -45,6 +45,7 @@ To https://github.com/enlight-tech/learnpython.git
 
 Branch 'master' set up to track remote branch 'master' from 'origin'.
 
+# Solution
 
 Go to Windows Credentials Manager -> Add Generic add below
 
