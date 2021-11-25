@@ -47,15 +47,16 @@ D:\LearnPython>git push -u origin master
 -----------
 
 
-1. > > …or create a new repository on the command line
-1. > > echo "# learnpython" >> README.md
-1. > > git init
-1. > > git add README.md
-1. > > git commit -m "first commit"
-1. > > git branch -M main
-1. > > git remote add origin https://github.com/enlight-tech/learnpython.git
-1. > > git push -u origin main
-1. > > …or push an existing repository from the command line
-1. > > git remote add origin https://github.com/enlight-tech/learnpython.git
-1. > > git branch -M main
-1. > > git push -u origin main
+1. **…or create a new repository on the command line**
+1. echo "# learnpython" >> README.md
+1. git init
+1. git add README.md
+1. git commit -m "first commit"
+1. git branch -M main
+1. git remote add origin https://github.com/enlight-tech/learnpython.git
+1. git push -u origin main
+
+1.** …or push an existing repository from the command line**
+1. git remote add origin https://github.com/enlight-tech/learnpython.git
+1. git branch -M main
+1. git push -u origin main
