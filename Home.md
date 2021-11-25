@@ -56,7 +56,7 @@ D:\LearnPython>git push -u origin master
 1. git remote add origin https://github.com/enlight-tech/learnpython.git
 1. git push -u origin main
 
-1.** …or push an existing repository from the command line**
+1. **…or push an existing repository from the command line**
 1. git remote add origin https://github.com/enlight-tech/learnpython.git
 1. git branch -M main
 1. git push -u origin main
