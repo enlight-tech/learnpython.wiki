@@ -26,24 +26,6 @@ D:\LearnPython>git push -u origin master
 
 **fatal: unable to access 'https://github.com/enlight-tech/learnpython.git/': The requested URL returned error: 403**
 
-D:\LearnPython>git push -u origin master
-
-Enumerating objects: 3, done.
-
-Counting objects: 100% (3/3), done.
-
-Delta compression using up to 4 threads
-
-Compressing objects: 100% (2/2), done.
-
-Writing objects: 100% (3/3), 263 bytes | 87.00 KiB/s, done.
-
-Total 3 (delta 0), reused 0 (delta 0)
-
-To https://github.com/enlight-tech/learnpython.git
- * [new branch]      master -> master
-
-Branch 'master' set up to track remote branch 'master' from 'origin'.
 
 # Solution
 
@@ -56,4 +38,8 @@ User name  :  vidguru@rediffmail.com
 Password   :  (Generate Token in github and add it here)
 
 save and close
+
+Push and check it works
+
+D:\LearnPython>git push -u origin master
 
